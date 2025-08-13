@@ -30,4 +30,4 @@ A simple web-based scientific calculator built with HTML, CSS, and JavaScript.
 
 ## License
 
-This project is open source and available under the
+This project is open source and available under the  [MIT License](LICENSE).
